@@ -8,7 +8,7 @@ We recommend having a decent GPU if you are training an Agent that makes use of 
 
 ## Supported Python Versions
 
-✗ >=3.5  
+✗ <=3.5  
 ✗ 3.6  
 ✓ 3.7  
 ✓✗ 3.8 (works but not officially supported)  
