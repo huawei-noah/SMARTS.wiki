@@ -4,13 +4,16 @@
 When submitting a bug report please provide as much of the following as you can:
 ```
 ## **BUG REPORT**
-**SMARTS Version**
+
+**SMARTS version**
+
+**Previous associated issues**
 
 **Steps to reproduce the bug**
 
 **Resulting and expected behaviour**
 
-**Error Logs**
+**Error logs**
  
 **System information**
  
@@ -24,3 +27,5 @@ When submitting a bug report please provide as much of the following as you can:
 **Impact [If known]**
 ```
 
+See an example issue:
+https://github.com/huawei-noah/SMARTS/issues/480#issue-794246847
