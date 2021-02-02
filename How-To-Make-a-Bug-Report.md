@@ -1,7 +1,7 @@
+## Bug Report Process
+* Search the issues for similar bugs (https://github.com/huawei-noah/SMARTS/issues)
+* If one does not exist open and use the following format (copy and paste):
 
-
-#
-When submitting a bug report please provide as much of the following as you can:
 ```
 ## **BUG REPORT**
 [Write a short description here]
@@ -33,5 +33,7 @@ When submitting a bug report please provide as much of the following as you can:
 **Impact [If known]**
 ```
 
+#
+## How to Fill Out the Bug Report
 See an example issue:
 https://github.com/huawei-noah/SMARTS/issues/480#issue-794246847
