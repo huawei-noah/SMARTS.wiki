@@ -4,16 +4,22 @@
 When submitting a bug report please provide as much of the following as you can:
 ```
 ## **BUG REPORT**
+[Write a short description here]
 
 **SMARTS version**
+[e.g. 0.4.12]
 
 **Previous associated issues**
+[Link any associated issues here]
 
 **Steps to reproduce the bug**
+[Description or code snippet to help reproduce the bug]
 
 **Resulting and expected behaviour**
+[e.g. Should print out "Hello world" but crashes with "Error: stack overflow"]
 
-**Error logs**
+**Error logs and screenshots**
+[Text or screenshots (preferably text)]
  
 **System information**
  
